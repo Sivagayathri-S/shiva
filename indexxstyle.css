@@ -1,0 +1,70 @@
+body{
+     background: linear-gradient(to right, #f8f5f0, #ece7df);
+    text-align:center;
+    padding-top:20px;
+}
+h1{
+    font-size:50px;
+    font-family:Georgia, serif;
+    color:#222;
+    margin-bottom:10px;
+}
+.subtitle{
+    color:#666;
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+body{
+    background-image: url("fashionbg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.back-btn{
+    position:absolute;
+    top:20px;
+    left:20px;
+    padding:10px 20px;
+    background-color:black;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.back-btn:hover{
+    opacity:0.8;
+}
+.card{
+    width:450px;
+    margin:auto;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.2);
+    cursor:pointer;
+    transition:all 0.3s ease;
+    background-color: white;
+}
+
+.card:hover{
+    background-color:burlywood;
+    transform:scale(1.05);
+     box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+
+.clicked{
+    transform:scale(0.95);
+    box-shadow:0 2px 8px rgba(0,0,0,0.3);
+}
+
+.card img{
+    height:500px;
+    object-fit:contain;
+}
+
+#card2,
+#card3{
+    display:none;
+}
