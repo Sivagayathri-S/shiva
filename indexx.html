@@ -10,29 +10,24 @@
 <body>
     <h1>Fashion Collection</h1>
     <p class="subtitle">Explore the Latest Fashion Trends</p>
-    <div id="card1" class="card" onclick="cardClick()">
+    <div id="card1" class="card"
+     onclick="window.location.href='menc.html';">
         <img src="men.png" class="card-img-top">
         <div class="card-body">
             <h5 class="card-title">Men Collection</h5>
             <p class="card-text">Trendy shirts and jeans.</p>
-            
 
         </div>
     </div>
-    <div id="card2" class="card" onclick="cardClick()">
+    <div id="card2" class="card"
+     onclick="window.location.href='womens.html'">
         <img src="women.png" class="card-img-top">
         <div class="card-body">
             <h5 class="card-title">Women Collection</h5>
             <p class="card-text">Modern fashion styles.</p>
         </div>
     </div>
-    <div id="card3" class="card" onclick="cardClick()">
-        <img src="kids.png" class="card-img-top">
-        <div class="card-body">
-            <h5 class="card-title">Kids Collection</h5>
-            <p class="card-text">Comfortable and colorful outfits.</p>
-        </div>
-    </div>
+    
      <button class="btn btn-secondary btn-lg mt-3" onclick="previousCard()">
     Back
 </button>
@@ -107,7 +102,9 @@ function cardClick(){
     },200);
 
 }
-
+function openMenPage(){
+    window.location.href = "men.html";
+}
 </script>
 
 </body>
